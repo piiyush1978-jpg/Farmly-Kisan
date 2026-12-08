@@ -1,496 +1,134 @@
 
-/* ==========================================
-   FARMLY KISAN - MIDNIGHT PURPLE + CYAN
-   Smart Farming • Better Tomorrow
-   ========================================== */
-
-:root {
-  --bg: #17152E;
-  --panel: #29264D;
-  --panel-dark: #211F40;
-  --cyan: #36D5F2;
-  --cyan-soft: rgba(54, 213, 242, 0.12);
-  --text: #F5F7FF;
-  --muted: #B9B8D0;
-  --border: rgba(255,255,255,0.10);
-  --success: #45D483;
-  --warning: #FFC857;
-  --danger: #FF6B81;
-  --radius: 16px;
-  --shadow: 0 8px 25px rgba(0,0,0,0.22);
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  min-height: 100vh;
-}
-
-a {
-  color: var(--cyan);
-  text-decoration: none;
-}
-
-button,
-input,
-select,
-textarea {
-  font: inherit;
-}
-
-/* TOPBAR */
-
-.topbar,
-.header {
-  background: var(--panel-dark);
-  color: var(--text);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 20px;
-}
-
-.topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.logo,
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 21px;
-  font-weight: bold;
-  color: var(--text);
-}
-
-.logo img {
-  width: 45px;
-  height: 45px;
-  object-fit: contain;
-}
-
-.menu-btn,
-#menuBtn,
-#menuButton {
-  background: var(--panel);
-  color: var(--cyan);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 9px 14px;
-  font-size: 23px;
-  cursor: pointer;
-}
-
-#langToggle,
-#languageButton {
-  background: var(--cyan);
-  color: var(--bg);
-  border: none;
-  border-radius: 9px;
-  padding: 10px 14px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-/* CONTAINER */
-
-.container,
-.main,
-.content {
-  width: 100%;
-  max-width: 1250px;
-  margin: auto;
-  padding: 22px;
-}
-
-/* HERO SECTION */
-
-.hero {
-  background: linear-gradient(135deg, #29264D, #263B59);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 30px;
-  margin-bottom: 25px;
-  box-shadow: var(--shadow);
-}
-
-.hero h1 {
-  color: var(--text);
-  font-size: clamp(25px, 4vw, 36px);
-  margin-bottom: 12px;
-}
-
-.hero p {
-  color: var(--muted);
-  font-size: 16px;
-}
-
-.hero-tag {
-  display: inline-block;
-  margin-top: 15px;
-  color: var(--cyan);
-  font-weight: bold;
-}
-
-/* HEADINGS */
-
-h1, h2, h3, h4 {
-  color: var(--text);
-  line-height: 1.3;
-}
-
-h2 {
-  margin-bottom: 15px;
-}
-
-.section-title {
-  color: var(--cyan);
-  margin: 25px 0 15px;
-}
-
-/* FEATURE GRID */
-
-.feature-grid,
-.features-grid,
-#featureGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
-}
-
-.feature-card {
-  display: block;
-  background: var(--panel);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
-  min-height: 140px;
-  transition: 0.2s ease;
-  box-shadow: var(--shadow);
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--cyan);
-  background: #302D59;
-}
-
-.feature-card h3 {
-  font-size: 17px;
-  margin: 8px 0;
-}
-
-.feature-card p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.feature-icon {
-  font-size: 30px;
-  margin-bottom: 8px;
-}
-
-/* STAT CARDS */
-
-.stats-grid,
-.stat-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 15px;
-  margin: 20px 0;
-}
-
-.stat-card {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: var(--shadow);
-}
-
-.stat-card h3 {
-  color: var(--cyan);
-  font-size: 25px;
-}
-
-.stat-card p {
-  color: var(--muted);
-}
-
-/* SIDEBAR */
-
-.sidebar {
-  background: var(--panel-dark);
-  color: var(--text);
-  border-right: 1px solid var(--border);
-}
-
-.sidebar a,
-.side-link {
-  display: block;
-  color: var(--text);
-  padding: 11px 14px;
-  border-radius: 9px;
-  margin: 4px 0;
-  transition: 0.2s;
-}
-
-.sidebar a:hover,
-.side-link:hover {
-  background: var(--panel);
-  color: var(--cyan);
-}
-
-/* SEARCH */
-
-.search-box,
-.search,
-input[type="search"] {
-  width: 100%;
-  background: var(--panel-dark);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px;
-  outline: none;
-}
-
-.search:focus,
-.search-box:focus,
-input:focus {
-  border-color: var(--cyan);
-}
-
-input::placeholder,
-textarea::placeholder {
-  color: #9998B5;
-}
-
-/* BUTTONS */
-
-button,
-.btn {
-  cursor: pointer;
-}
-
-.btn,
-button.primary {
-  display: inline-block;
-  background: var(--cyan);
-  color: var(--bg);
-  border: none;
-  border-radius: 10px;
-  padding: 11px 18px;
-  font-weight: bold;
-  transition: 0.2s;
-}
-
-.btn:hover,
-button.primary:hover {
-  background: #75E7FA;
-  transform: translateY(-2px);
-}
-
-button.secondary {
-  background: var(--panel);
-  color: var(--cyan);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 10px 15px;
-}
-
-/* FORMS */
-
-input,
-select,
-textarea {
-  max-width: 100%;
-}
-
-input:not([type="checkbox"]):not([type="radio"]),
-select,
-textarea {
-  background: var(--panel-dark);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  padding: 11px;
-}
-
-label {
-  color: var(--muted);
-  display: block;
-  margin-bottom: 6px;
-}
-
-form {
-  display: grid;
-  gap: 12px;
-}
-
-/* TABLES */
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: var(--panel);
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-th {
-  background: var(--panel-dark);
-  color: var(--cyan);
-  text-align: left;
-}
-
-th, td {
-  padding: 12px;
-  border-bottom: 1px solid var(--border);
-}
-
-td {
-  color: var(--text);
-}
-
-/* CONTENT PANELS */
-
-.card,
-.panel,
-.info-box {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
-  margin-bottom: 16px;
-  box-shadow: var(--shadow);
-}
-
-.card p,
-.panel p,
-.info-box p {
-  color: var(--muted);
-}
-
-/* STATUS LABELS */
-
-.success {
-  color: var(--success);
-}
-
-.warning {
-  color: var(--warning);
-}
-
-.danger {
-  color: var(--danger);
-}
-
-/* ABOUT */
-
-.about {
-  background: var(--panel-dark);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 22px;
-  margin-top: 25px;
-}
-
-.about h2 {
-  color: var(--cyan);
-}
-
-/* FOOTER */
-
-.footer {
-  background: var(--panel-dark);
-  color: var(--muted);
-  text-align: center;
-  padding: 22px;
-  margin-top: 35px;
-  border-top: 1px solid var(--border);
-}
-
-/* IMAGES */
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* ACCESSIBILITY */
-
-button:focus-visible,
-a:focus-visible,
-input:focus-visible {
-  outline: 2px solid var(--cyan);
-  outline-offset: 3px;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 768px) {
-  .container,
-  .main,
-  .content {
-    padding: 15px;
+/* FARMLY KISAN - WORKING NAVIGATION */
+const features = [
+  ["🌾","Crop Information","फसल की जानकारी","crops.html","200+ crop details","200+ फसलों की जानकारी"],
+  ["🌦️","Live Weather","लाइव मौसम","weather.html","Weather and forecasts","मौसम और पूर्वानुमान"],
+  ["🏪","Mandi Rates","मंडी भाव","market.html","Market prices","मंडी के ताजा भाव"],
+  ["🤖","P FARMY AI Doctor","P FARMY AI डॉक्टर","pfarmy.html","Crop disease identification","फसल की बीमारी पहचान"],
+  ["🧪","Soil Health","मिट्टी का स्वास्थ्य","soil-health.html","Soil health information","मिट्टी की सेहत"],
+  ["💧","Smart Irrigation","स्मार्ट सिंचाई","irrigation.html","Irrigation management","सिंचाई प्रबंधन"],
+  ["🌱","Fertilizer Guide","खाद गाइड","fertilizer.html","Fertilizer information","खाद की जानकारी"],
+  ["🚜","Farm Machinery","कृषि मशीनरी","machinery.html","Agricultural equipment","कृषि उपकरण"],
+  ["🌿","Quality Seeds","उन्नत बीज","seeds.html","Seed information","बीज की जानकारी"],
+  ["💰","Farm Expenses","खेती का खर्च","expenses.html","Track farming expenses","खेती का खर्च"],
+  ["📈","Profit Calculator","लाभ कैलकुलेटर","profit.html","Profit and loss","लाभ और नुकसान"],
+  ["🏛️","Government Schemes","सरकारी योजनाएँ","schemes.html","Farmer schemes","किसान योजनाएँ"],
+  ["🛡️","Crop Insurance","फसल बीमा","insurance.html","Crop insurance information","फसल बीमा जानकारी"],
+  ["🛒","Marketplace","मार्केटप्लेस","marketplace.html","Agriculture buying and selling","कृषि खरीद-बिक्री"],
+  ["💬","AI Farming Assistant","AI कृषि सहायक","assistant.html","Farming assistance","खेती में सहायता"],
+  ["📰","Agri News","कृषि समाचार","news.html","Agriculture news","कृषि समाचार"],
+  ["👨‍🌾","Farmer Community","किसान समुदाय","community.html","Connect with farmers","किसानों से जुड़ें"],
+  ["📅","Crop Calendar","फसल कैलेंडर","calendar.html","Crop planning calendar","फसल योजना कैलेंडर"],
+  ["🧑‍💼","Admin Panel","एडमिन पैनल","admin.html","Administration","प्रशासन"],
+  ["🛰️","Satellite Monitoring","सैटेलाइट निगरानी","satellite.html","Field monitoring","खेत की निगरानी"],
+  ["🚁","Drone Farming","ड्रोन खेती","drone.html","Drone technology","ड्रोन तकनीक"],
+  ["📡","Smart Sensors","स्मार्ट सेंसर","sensors.html","Sensor information","सेंसर जानकारी"],
+  ["🌽","Yield Prediction","उपज अनुमान","yield.html","Crop yield prediction","फसल उपज का अनुमान"],
+  ["📱","Digital Farming","डिजिटल खेती","digital-farming.html","Digital agriculture","डिजिटल कृषि"],
+  ["🤝","Direct Market","सीधा बाजार","direct-market.html","Direct selling","सीधी बिक्री"],
+  ["🚚","Farm Logistics","कृषि लॉजिस्टिक्स","logistics.html","Transport services","परिवहन सुविधा"],
+  ["🏦","Farm Finance","कृषि वित्त","finance.html","Agricultural finance","कृषि वित्त"],
+  ["🎙️","Voice Assistant","वॉइस असिस्टेंट","voice.html","Voice-based help","आवाज से सहायता"],
+  ["📚","Offline Library","ऑफलाइन लाइब्रेरी","offline-library.html","Offline farming information","ऑफलाइन कृषि जानकारी"],
+  ["🐛","Pest Detection","कीट पहचान","pest-detection.html","Pest identification","कीटों की पहचान"],
+  ["🚰","Water Management","जल प्रबंधन","water-management.html","Water management","जल प्रबंधन"],
+  ["🧫","Soil Testing","मिट्टी परीक्षण","soil-testing.html","Soil testing information","मिट्टी की जाँच"],
+  ["🏬","Crop Storage","फसल भंडारण","storage.html","Crop storage information","फसल भंडारण"],
+  ["👨‍💻","About Farmly Kisan","Farmly Kisan के बारे में","about.html","About our platform","हमारे प्लेटफॉर्म के बारे में"],
+  ["⚙️","Settings","सेटिंग्स","settings.html","App settings","ऐप सेटिंग्स"]
+];
+
+document.addEventListener("DOMContentLoaded", () => {
+  const isFeaturePage = location.pathname.includes("/pages/");
+  const pagePrefix = isFeaturePage ? "" : "pages/";
+  let language = localStorage.getItem("farmly-language") || "en";
+
+  const grid = document.getElementById("featureGrid");
+  const sideLinks = document.getElementById("sideLinks");
+  const menuButton = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+  const languageButton = document.getElementById("langToggle");
+
+  function renderFeatures() {
+    if (grid) {
+      grid.innerHTML = features.map(item => `
+        <a class="feature-card" href="${pagePrefix}${item[3]}">
+          <div class="feature-icon">${item[0]}</div>
+          <h3>${language === "en" ? item[1] : item[2]}</h3>
+          <p>${language === "en" ? item[4] : item[5]}</p>
+        </a>
+      `).join("");
+    }
+
+    if (sideLinks) {
+      sideLinks.innerHTML = features.map(item => `
+        <a class="side-link" href="${pagePrefix}${item[3]}">
+          ${item[0]} ${language === "en" ? item[1] : item[2]}
+        </a>
+      `).join("");
+    }
+
+    const count = document.querySelector(".count-pill");
+    if (count) {
+      count.textContent = language === "en"
+        ? features.length + " FEATURES"
+        : features.length + " सुविधाएँ";
+    }
   }
 
-  .hero {
-    padding: 21px;
+  function closeMenu() {
+    if (sidebar) sidebar.classList.remove("active");
+    if (overlay) overlay.classList.remove("show");
   }
 
-  .feature-grid,
-  .features-grid,
-  #featureGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+  if (menuButton && sidebar) {
+    menuButton.addEventListener("click", event => {
+      event.stopPropagation();
+      sidebar.classList.toggle("active");
+      if (overlay) overlay.classList.toggle("show");
+    });
   }
 
-  .feature-card {
-    padding: 14px;
-    min-height: 130px;
+  if (overlay) {
+    overlay.addEventListener("click", closeMenu);
   }
 
-  .feature-card h3 {
-    font-size: 14px;
+  if (sidebar) {
+    sidebar.addEventListener("click", event => {
+      if (event.target.closest("a")) closeMenu();
+    });
   }
 
-  .feature-card p {
-    font-size: 12px;
+  if (languageButton) {
+    languageButton.addEventListener("click", () => {
+      language = language === "en" ? "hi" : "en";
+      localStorage.setItem("farmly-language", language);
+      document.documentElement.lang = language;
+
+      document.querySelectorAll("[data-en][data-hi]").forEach(element => {
+        element.textContent =
+          language === "en"
+            ? element.dataset.en
+            : element.dataset.hi;
+      });
+
+      languageButton.textContent =
+        language === "en" ? "हिन्दी" : "English";
+
+      renderFeatures();
+    });
   }
 
-  .topbar,
-  .header {
-    padding: 12px;
-  }
-}
-
-@media (max-width: 360px) {
-  .feature-grid,
-  .features-grid,
-  #featureGrid {
-    grid-template-columns: 1fr;
+  document.documentElement.lang = language;
+  if (languageButton) {
+    languageButton.textContent =
+      language === "en" ? "हिन्दी" : "English";
   }
 
-  .logo,
-  .brand {
-    font-size: 17px;
-  }
-  }
-  
+  document.querySelectorAll("[data-current-year], #year").forEach(element => {
+    element.textContent = new Date().getFullYear();
+  });
+
+  renderFeatures();
+});
